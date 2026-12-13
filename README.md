@@ -18,3 +18,4 @@ A modern, modular web application for travel planning that provides real-time we
 ## How to reach me
 - LinkedIn: [linkedin.com/in/your-profile]
 - Email: reshetova.developer@gmail.com
+- Telegram : https://t.me/reshetova_daria
