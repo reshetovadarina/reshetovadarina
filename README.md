@@ -8,7 +8,7 @@ I enjoy turning ideas into clean, responsive web pages.
 - Vue.js (Vue 3): Composition API (<script setup>), custom composables, component architecture (props, emits), reactivity & lifecycle hooks.
 - Code Quality & Tooling: ESLint, Prettier, Vite, Git / GitHub.
 - Currently Learning: Vue Router.
-- 
+  
 ## Featured project
 **[Polar Ice Cream](https://github.com/reshetovadarina/polar-ice-cream-landing)**
 A responsive landing page for **Polar**, a brand making ice cream, cakes, and sweet desserts. Built with pure HTML and CSS, focusing on clean layout, media queries, and web accessibility.
