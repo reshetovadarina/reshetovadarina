@@ -20,6 +20,5 @@ Build and manage your personal watchlist. Search for movies via the **OMDb API**
 Check real-time weather for your next destination and save trip ideas to a personal wishlist. Pick a travel date, leave notes, and keep all your plans stored right in your browser.
 
 ## How to reach me
-- LinkedIn: [linkedin.com/in/your-profile]
 - Email: reshetova.developer@gmail.com
 - Telegram : https://t.me/reshetova_daria
