@@ -19,6 +19,9 @@ Build and manage your personal watchlist. Search for movies via the **OMDb API**
 **[Travel Weather Planner](https://github.com/reshetovadarina/travel-weather-planner)**
 Check real-time weather for your next destination and save trip ideas to a personal wishlist. Pick a travel date, leave notes, and keep all your plans stored right in your browser.
 
+**[Smachno](https://github.com/reshetovadarina/Smachno)**
+A culinary web application for searching, viewing, saving, and creating recipes with dynamic portion recalculation and a built-in cooking timer.
+
 ## How to reach me
 - Email: reshetova.developer@gmail.com
 - Telegram : https://t.me/reshetova_daria
