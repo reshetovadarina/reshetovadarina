@@ -8,13 +8,14 @@ I enjoy turning ideas into clean, responsive web pages.
 - Git & GitHub
 ## Featured project
 **[Polar Ice Cream](https://github.com/reshetovadarina/polar-ice-cream-landing)**
-This is a modern, vibrant, and responsive landing page for a company that produces premium ice cream, desserts, and confectionery. The project is designed to attract customers through its visual style, a clear presentation of benefits, and a user-friendly product catalog.
+A responsive landing page for **Polar**, a brand making ice cream, cakes, and sweet desserts. Built with pure HTML and CSS, focusing on clean layout, media queries, and web accessibility.
 
 **[Movie Wishlist](https://github.com/reshetovadarina/movie-wishlist)**
-A modern, modular web application built entirely in JavaScript, designed to make it easy to create a personal list of movies you want to watch and quickly search for films in the global OMDb API database.
+Build and manage your personal watchlist. Search for movies via the **OMDb API** or add them manually, track what you've already seen, and switch between light and dark themes.
 
 **[Travel Weather Planner](https://github.com/reshetovadarina/travel-weather-planner)**
-A modern, modular web application for travel planning that provides real-time weather updates using the OpenWeatherMap API.
+Check real-time weather for your next destination and save trip ideas to a personal wishlist. Pick a travel date, leave notes, and keep all your plans stored right in your browser.
+
 ## How to reach me
 - LinkedIn: [linkedin.com/in/your-profile]
 - Email: reshetova.developer@gmail.com
