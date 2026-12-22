@@ -5,9 +5,8 @@ I enjoy turning ideas into clean, responsive web pages.
 ## 🛠 What I'm learning
 - HTML5 & CSS3: Semantic HTML, Responsive Layout, Flexbox, CSS Grid, Positioning, BEM methodology, Accessibility (A11y).
 - JavaScript (ES6+): Asynchronous JS (async/await, fetch, REST APIs), ES Modules, DOM manipulation, event handling, localStorage.
-- Vue.js (Vue 3): Composition API (<script setup>), custom composables, component architecture (props, emits), reactivity & lifecycle hooks.
+- Vue.js (Vue 3): Composition API (<script setup>), custom composables, component architecture (props, emits), reactivity & lifecycle hooks,  Vue Router.
 - Code Quality & Tooling: ESLint, Prettier, Vite, Git / GitHub.
-- Currently Learning: Vue Router.
   
 ## Featured project
 **[Polar Ice Cream](https://github.com/reshetovadarina/polar-ice-cream-landing)**
